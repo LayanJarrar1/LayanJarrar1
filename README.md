@@ -39,7 +39,7 @@ I enjoy turning complex requirements into systems that are clean, reliable and e
 **Currently**
 
 - Building **Resto HQ**, the AI layer of the Resto restaurant platform
-- Shipping **Riptide**, an open-source download manager for Windows, in Rust
+- Maintaining **Riptide**, an open-source download manager for Windows, in Rust
 - Back-End trainee at **ICTC · Al-Quds Open University**
 - Maintaining an **Enterprise Application Foundation** on .NET 10
 
@@ -156,57 +156,57 @@ I enjoy turning complex requirements into systems that are clean, reliable and e
 
 <!-- ══════════════════════════════ FEATURED PROJECTS ══════════════════════════════ -->
 
-## Featured Projects
-
-<table>
-<tr>
-<td colspan="2">
+## Open Source
 
 <div align="center">
-<a href="https://riptide-dm.com/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://riptide-dm.com/assets/riptide-logo-dark.svg"/>
-  <img src="https://riptide-dm.com/assets/riptide-logo-light.svg" height="56" alt="Riptide"/>
-</picture>
-</a>
 
 ### Riptide · Download Manager
-<sub><b>Creator</b> · Open source · Windows 10 / 11 · v0.1.0-beta.4</sub>
+
+<a href="https://github.com/LayanJarrar1/Riptide"><img src="https://img.shields.io/badge/Open%20Source-22C55E?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source"/></a>
+<img src="https://img.shields.io/badge/License-GPL--3.0-14532D?style=flat-square" alt="GPL-3.0"/>
+<a href="https://github.com/LayanJarrar1/Riptide/releases/latest"><img src="https://img.shields.io/github/v/release/LayanJarrar1/Riptide?include_prereleases&style=flat-square&label=Release&labelColor=1F2937&color=7C3AED" alt="Latest release"/></a>
+<a href="https://github.com/LayanJarrar1/Riptide/stargazers"><img src="https://img.shields.io/github/stars/LayanJarrar1/Riptide?style=flat-square&label=Stars&labelColor=1F2937&color=F59E0B" alt="Stars"/></a>
+
+<sub><b>Creator & Maintainer</b> · Windows 10 / 11</sub>
 
 A free, open-source download manager for Windows, built in Rust as a modern alternative to IDM.
 
 <a href="https://riptide-dm.com/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://riptide-dm.com/assets/screenshots/app-en-dark-1040.webp"/>
-  <img src="https://riptide-dm.com/assets/screenshots/app-en-light-1040.webp" width="92%" alt="Riptide main window"/>
+  <img src="https://riptide-dm.com/assets/screenshots/app-en-light-1040.webp" width="100%" alt="Riptide main window"/>
 </picture>
 </a>
 
-</div>
+<img src="https://riptide-dm.com/assets/screenshots/crop-add-en-dark.webp" width="32%" alt="Adding a download"/>
+<img src="https://riptide-dm.com/assets/screenshots/app-ar-dark-560.webp" width="32%" alt="Arabic right-to-left interface"/>
+<img src="https://riptide-dm.com/assets/screenshots/crop-drawer-en-dark.webp" width="32%" alt="Download details"/>
 
-<table>
-<tr>
-<td width="33%" align="center"><img src="https://riptide-dm.com/assets/screenshots/ext-popup-en.webp" width="100%" alt="Browser extension popup"/><br/><sub>Chrome / Edge extension</sub></td>
-<td width="33%" align="center"><img src="https://riptide-dm.com/assets/screenshots/new-research-results-en.webp" width="100%" alt="Research results"/><br/><sub>Research with optional AI</sub></td>
-<td width="33%" align="center"><img src="https://riptide-dm.com/assets/screenshots/app-ar-dark-560.webp" width="100%" alt="Arabic right-to-left interface"/><br/><sub>Arabic RTL interface</sub></td>
-</tr>
-</table>
+<sub>Adding a download · Arabic right-to-left interface · Download details</sub>
+
+</div>
 
 - **Up to 32 connections per file** with work stealing, exact resume and **SHA-256 verification**
 - **BitTorrent** (magnet and .torrent) and **video downloads** via bundled yt-dlp, including audio-only MP3 / M4A
+- **Chrome / Edge extension** that hands browser downloads to Riptide automatically
 - Scheduled queues, batch downloads, a robots.txt-aware site grabber and a two-pane file manager
 - Full **English and Arabic** interfaces with right-to-left mirroring
 
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows"/> <img src="https://img.shields.io/badge/BitTorrent-2E1065?style=flat-square" alt="BitTorrent"/> <img src="https://img.shields.io/badge/yt--dlp-2E1065?style=flat-square" alt="yt-dlp"/> <img src="https://img.shields.io/badge/License-GPL--3.0-14532D?style=flat-square" alt="GPL-3.0"/>
+<div align="center">
 
-<a href="https://riptide-dm.com/"><img src="https://img.shields.io/badge/Website-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://github.com/LayanJarrar1/Riptide"><img src="https://img.shields.io/badge/Source%20code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/></a>
-<a href="https://github.com/LayanJarrar1/Riptide/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Download"/></a>
-<a href="https://github.com/LayanJarrar1/Riptide"><img src="https://img.shields.io/github/stars/LayanJarrar1/Riptide?style=flat-square&label=Stars&labelColor=1F2937&color=7C3AED" alt="Stars"/></a>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows"/> <img src="https://img.shields.io/badge/BitTorrent-2E1065?style=flat-square" alt="BitTorrent"/> <img src="https://img.shields.io/badge/yt--dlp-2E1065?style=flat-square" alt="yt-dlp"/>
 
-</td>
-</tr>
-</table>
+<a href="https://riptide-dm.com/"><img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://github.com/LayanJarrar1/Riptide"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
+<a href="https://github.com/LayanJarrar1/Riptide/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Download"/></a>
+
+<sub>Contributions, issues and feature ideas are welcome.</sub>
+
+</div>
+
+<br/>
+
+## Featured Projects
 
 <table>
 <tr>
@@ -356,8 +356,8 @@ A Python RAG service that answers questions directly from custom documents, with
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LayanJarrar1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9&ring_color=7C3AED"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LayanJarrar1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=7C3AED&text_color=334155&ring_color=7C3AED" alt="GitHub stats"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LayanJarrar1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9&ring_color=7C3AED"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LayanJarrar1&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=7C3AED&text_color=334155&ring_color=7C3AED" alt="GitHub stats"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LayanJarrar1&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
@@ -372,11 +372,6 @@ A Python RAG service that answers questions directly from custom documents, with
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LayanJarrar1&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D"/>
   <img src="https://streak-stats.demolab.com/?user=LayanJarrar1&hide_border=true&background=FFFFFF&ring=7C3AED&fire=7C3AED&currStreakLabel=6D28D9&sideLabels=334155&dates=64748B&currStreakNum=0F172A&sideNums=0F172A&stroke=E2E8F0" alt="GitHub streak"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=LayanJarrar1&hide_border=true&bg_color=0D1117&color=A78BFA&line=7C3AED&point=38BDF8&area=true&area_color=7C3AED&title_color=A78BFA"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LayanJarrar1&hide_border=true&bg_color=FFFFFF&color=6D28D9&line=7C3AED&point=0EA5E9&area=true&area_color=C4B5FD&title_color=6D28D9" alt="Contribution activity graph"/>
 </picture>
 
 <picture>
